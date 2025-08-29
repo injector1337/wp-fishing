@@ -1,0 +1,186 @@
+-- OX INVENTORY ITEMS FOR WP-FISHING
+-- Copy these items to your ox_inventory/data/items.lua file
+
+-- FISH ITEMS
+["catfish"] = {
+    label = "Kedi Balığı",
+    weight = 1,
+    stack = true,
+    close = true,
+    description = "Tatlı su balığı, lezzetli eti var",
+    client = {
+        image = "catfish.png"
+    }
+},
+
+["perch"] = {
+    label = "Levrek",
+    weight = 1,
+    stack = true,
+    close = true,
+    description = "Deniz balığı, yüksek kaliteli et",
+    client = {
+        image = "perch.png"
+    }
+},
+
+["r_white_sturgeon"] = {
+    label = "Mersin Balığı",
+    weight = 1,
+    stack = true,
+    close = true,
+    description = "Büyük tatlı su balığı",
+    client = {
+        image = "r_white_sturgeon.png"
+    }
+},
+
+["rbluegill"] = {
+    label = "Somon",
+    weight = 1,
+    stack = true,
+    close = true,
+    description = "Değerli deniz balığı",
+    client = {
+        image = "r_bluegill.png"
+    }
+},
+
+["owhiteseabass"] = {
+    label = "Palamut",
+    weight = 1,
+    stack = true,
+    close = true,
+    description = "Hızlı deniz balığı",
+    client = {
+        image = "o_white_seabass.png"
+    }
+},
+
+["bonitosfish"] = {
+    label = "Bonitos Balığı",
+    weight = 1,
+    stack = true,
+    close = true,
+    description = "Nadir bulunan deniz balığı",
+    client = {
+        image = "bonitosfish.png"
+    }
+},
+
+["legendaryfish"] = {
+    label = "Efsanevi Balık",
+    weight = 2,
+    stack = true,
+    close = true,
+    description = "Çok nadir bulunan efsanevi balık!",
+    client = {
+        image = "legendaryfish.png"
+    }
+},
+
+-- FISHING RODS
+["fishingrod"] = {
+    label = "Balık Olta",
+    weight = 1,
+    stack = false,
+    close = true,
+    description = "Temel balık tutma oltası",
+    client = {
+        image = "fishingrod.png"
+    }
+},
+
+["basicrod"] = {
+    label = "Basit Olta",
+    weight = 1,
+    stack = false,
+    close = true,
+    description = "Başlangıç seviyesi balık oltası",
+    client = {
+        image = "basicrod.png"
+    }
+},
+
+["advrod"] = {
+    label = "Gelişmiş Olta",
+    weight = 1,
+    stack = false,
+    close = true,
+    description = "Orta seviye balık oltası, daha iyi şans",
+    client = {
+        image = "advrod.png"
+    }
+},
+
+["goldrod"] = {
+    label = "Altın Olta",
+    weight = 1,
+    stack = false,
+    close = true,
+    description = "Premium balık oltası, en yüksek şans",
+    client = {
+        image = "goldrod.png"
+    }
+},
+
+-- FISHING BAITS
+["fishbait"] = {
+    label = "Balık Yemi",
+    weight = 0.1,
+    stack = true,
+    close = true,
+    description = "Temel balık yemi",
+    client = {
+        image = "fishbait.png"
+    }
+},
+
+["basicbait"] = {
+    label = "Standart Yem",
+    weight = 0.1,
+    stack = true,
+    close = true,
+    description = "Standart kalite balık yemi",
+    client = {
+        image = "basicbait.png"
+    }
+},
+
+["premiumbait"] = {
+    label = "Premium Yem",
+    weight = 0.1,
+    stack = true,
+    close = true,
+    description = "Yüksek kalite balık yemi, nadir balık şansı",
+    client = {
+        image = "premiumbait.png"
+    }
+},
+
+-- LICENSE
+["fishinglicense"] = {
+    label = "Balıkçılık Ruhsatı",
+    weight = 0,
+    stack = false,
+    close = true,
+    description = "Balık tutmak için gerekli ruhsat",
+    client = {
+        image = "fishinglicense.png"
+    }
+},
+
+-- WATER BOTTLE (for shop)
+["water"] = {
+    label = "Su Şişesi",
+    weight = 0.5,
+    stack = true,
+    close = true,
+    description = "Temiz içme suyu",
+    client = {
+        image = "water.png"
+    }
+}
+
+
+

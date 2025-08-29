@@ -1,0 +1,22 @@
+Config = Config or {}
+Config.DiscordWebhook = ''
+Config.EventNames = {
+    catchFish = 'wpfish:catchFish_48291',
+    sellFish = 'wpfish:sellFish_19384',
+    getPlayerData = 'wpfish:getPlayerData_38472',
+    getFishList = 'wpfish:getFishList_92813',
+    getShopItems = 'wpfish:getShopItems_57213',
+    buyShopItem = 'wpfish:buyShopItem_21938',
+    playerData = 'wpfish:playerData_18392',
+    fishList = 'wpfish:fishList_49281',
+    shopItems = 'wpfish:shopItems_38491',
+    notify = 'wpfish:notify_91823',
+    leaderboard = 'wpfish:leaderboard_23819',
+    getCollection = 'wpfish:getCollection_49201',
+    collectionData = 'wpfish:collectionData_49202',
+    getTournamentStatus = 'wpfish:getTournamentStatus_49203',
+    tournamentStatus = 'wpfish:tournamentStatus_49204',
+    getTasks = 'wpfish:getTasks_49205',
+    tasksData = 'wpfish:tasksData_49206',
+    rareCatch = 'wpfish:rareCatch_49207',
+} 
